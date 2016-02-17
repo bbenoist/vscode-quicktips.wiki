@@ -1,5 +1,3 @@
-# Extensions with QuickTips support
-
 If you have one of the following extensions installed, QuickTips will also display some tips about the extension.
 
 > **Extension developers:** If your code supports QuickTips, be sure to add your own extension on this Wiki page.

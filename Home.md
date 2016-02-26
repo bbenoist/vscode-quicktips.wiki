@@ -1,1 +1,1 @@
-Welcome to the vscode-quicktips wiki!
+[Extensions with QuickTips support](https://github.com/bbenoist/vscode-quicktips/wiki/Extensions-with-QuickTips-support)

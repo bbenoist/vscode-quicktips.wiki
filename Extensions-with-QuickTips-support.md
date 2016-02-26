@@ -4,7 +4,7 @@ If you have one of the following extensions installed, QuickTips will also displ
 
 | Name                   | ID                 |
 |------------------------|------------------- |
-| [Vagrant](vagrant-ext) | `bbenoist.vagrant` |
+| [Vagrant](vagrant-ext) | `bbenoist.Vagrant` |
 | [Shell](shell-ext)     | `bbenoist.Shell`   |
 
 [vagrant-ext]: https://marketplace.visualstudio.com/items?itemName=bbenoist.Vagrant
